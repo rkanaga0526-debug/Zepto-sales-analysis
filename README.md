@@ -87,10 +87,7 @@ The dashboard includes:
 ---
 
 # Dashboard Preview
-
-## Dashboard Overview
-![Dashboard Overview](dashboard-preview/Power Bi project.png)
-
+![Dashboard Overview](dashboard-preview/Power%20Bi%20project.png)
 ---
 
 # Data Cleaning
