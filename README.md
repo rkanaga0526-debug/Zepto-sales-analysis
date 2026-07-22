@@ -89,7 +89,7 @@ The dashboard includes:
 # Dashboard Preview
 
 ## Dashboard Overview
-![Dashboard Overview](dashboard-preview/overview.png)
+![Dashboard Overview](dashboard-preview/Power Bi project.png)
 
 ---
 
